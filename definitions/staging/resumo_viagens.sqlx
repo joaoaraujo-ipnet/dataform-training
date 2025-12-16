@@ -5,8 +5,14 @@ config {
     assertions:{
         nonNull: ["total_viagens"],
         uniqueKey: ["subscriber_type"]
+    },
+    bigquery : {
+        labels:{
+            environment: "${dataform.projectConfig.vars.ambiente}",
+            owner: "${dataform.projectConfig.vars.dono_dados}"
+        }
     }
-}
+    }
 
 SELECT
     subscriber_type,
