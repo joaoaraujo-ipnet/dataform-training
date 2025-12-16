@@ -8,8 +8,8 @@ config {
     },
     bigquery : {
         labels:{
-            environment: "${dataform.projectConfig.vars.ambiente}",
-            owner: "${dataform.projectConfig.vars.dono_dados}"
+            environment: dataform.projectConfig.vars.ambiente,
+            owner: dataform.projectConfig.vars.dono_dados
         }
     }
     }
