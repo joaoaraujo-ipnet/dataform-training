@@ -17,7 +17,7 @@ config {
 SELECT
     subscriber_type,
     COUNT(*) AS total_viagens,
-    AVG(duration_minutes) AS duracao_media_minutos
+    SUM(duration_minutes) AS duracao_media_minutos
 FROM
     ${ref("bikeshare_trips")}
 GROUP BY 
