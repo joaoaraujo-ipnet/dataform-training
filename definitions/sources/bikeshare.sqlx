@@ -1,7 +1,0 @@
-config {
-  type: "declaration",
-  database: "bigquery-public-data",
-  schema: "Billing",
-  name: "clustered_billing_export_detalhado",
-  description: "Tabela bruta de viagens de bicicleta (Fonte Pública)"
-}
