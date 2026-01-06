@@ -1,0 +1,9 @@
+defaultProject: ipnet-data-cr
+defaultDataset: SANDBOX
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.35
+# Variáveis Personalizadas 
+vars:
+  ambiente: "dev"
+  dono_dados: "joao_araujo"
+   
