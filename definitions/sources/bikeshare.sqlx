@@ -1,7 +1,7 @@
 config {
   type: "declaration",
   database: "bigquery-public-data",
-  schema: "austin_bikeshare",
-  name: "bikeshare_trips",
+  schema: "Billing",
+  name: "clustered_billing_export_detalhado",
   description: "Tabela bruta de viagens de bicicleta (Fonte Pública)"
 }

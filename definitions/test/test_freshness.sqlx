@@ -1,0 +1,7 @@
+config {
+    type: "table",
+    name: "monitoramento_frescor_dados",
+    description: "Tabela de controle de atualização dos relatórios"
+}
+
+${utils.check_table_freshness("Relatório RIMA ", "`riogaleao-dev-qa.RIMA.relatorio_rima`", 0, "DATA_GERACAO_RIMA")}
